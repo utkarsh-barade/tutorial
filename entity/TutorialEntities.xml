@@ -6,6 +6,7 @@
     <entity entity-name="Tutorial" package="tutorial">
         <field name="tutorialId" type="id" is-pk="true"/>
         <field name="description" type="text-medium" />
+        <field name="name" type="text-medium"/>
 
     </entity>
 
