@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<entity-facade-xml type="seed">
+
+    <tutorial.Tutorial tutorialId="TUT001" description="This is the first tutorial data entry."/>
+    <tutorial.Tutorial tutorialId="TUT002" description="This is the second tutorial"/>
+
+</entity-facade-xml>
+
